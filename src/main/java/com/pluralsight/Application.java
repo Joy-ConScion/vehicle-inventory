@@ -1,5 +1,6 @@
 package com.pluralsight;
 
+import java.util.Scanner;
 public class Application {
 
 
@@ -26,10 +27,14 @@ public class Application {
         Vehicles[18] = new Vehicle(101139, "Jeep Wrangler", "Yellow", 18479, 67000);
         Vehicles[19] = new Vehicle(101140, "Jeep Wrangler", "White", 55679, 98000);
 
-        for (Vehicle vehicle:Vehicles){
-//            System.out.println(vehicle);
-            System.out.println("What do you want to do? [1 - List all vehicles | 2 - Search by make/model | 3 - Search by price range | 4 - Search by color | 5 - Add a vehicle | 6 - Quit]");
+        System.out.println("What do you want to do? [1 - List all vehicles | 2 - Search by make/model | 3 - Search by price range | 4 - Search by color | 5 - Add a vehicle | 6 - Quit]");
 
+
+//        for (Vehicle vehicle:Vehicles){
+//            System.out.println(vehicle);
+//            if (i % 3 == 0) {
+//                break;
+//            }
         }
 
 
